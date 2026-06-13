@@ -1,0 +1,44 @@
+[
+  {
+    "nama": "Raja Ampat",
+    "harga": "Rp 250.000 ",
+    "lokasi": "Papua Barat",
+    "deskripsi": "Surga bawah laut dengan pemandangan pulau-pulau eksotis.",
+    "gambar": "https://images.unsplash.com/photo-1518509562904-e7ef99cdcc86?w=800"
+  },
+  {
+    "nama": "Gunung Bromo",
+    "lokasi": "Jawa Timur",
+    "harga": "Rp 300.000  ",
+    "deskripsi": "Wisata gunung dengan panorama matahari terbit yang terkenal.",
+    "gambar": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSN_i1FaMH6COQuI6iQp0Ykq2IxqMWVrKxUi46KwielJA&s=10"
+  },
+  {
+    "nama": "Danau Toba",
+    "lokasi": "Sumatera Utara",
+    "harga": "Rp 150.000 ",
+    "deskripsi": "Danau vulkanik terbesar di Asia Tenggara.",
+    "gambar": "https://regalsprings.co.id/wp-content/uploads/2023/05/Danau-Toba.png"
+  },
+  {
+    "nama": "Labuan Bajo",
+    "lokasi": "Nusa Tenggara Timur",
+    "harga": "Rp 50.000 ",
+    "deskripsi": "Gerbang menuju Pulau Komodo dengan laut yang indah.",
+    "gambar": "https://awsimages.detik.net.id/community/media/visual/2021/07/05/wisata-super-prioritas-labuan-bajo_169.jpeg?w=500&q=90"
+  },
+  {
+    "nama": "Pantai Kuta",
+    "lokasi": "Bali",
+    "harga": "Rp 200.000 ",
+    "deskripsi": "Pantai terkenal dengan sunset yang memukau.",
+    "gambar": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGvNBkevr82h_RBGyAnp3wojmkxp3ChW3-APzAH1lZ5Q&s=10"
+  },
+  {
+    "nama": "Kawah Ijen",
+    "lokasi": "Banyuwangi",
+    "harga": "Rp 120.000 ",
+    "deskripsi": "Fenomena blue fire yang terkenal hingga mancanegara.",
+    "gambar": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQg3CAeiSulzixIcH0k7nNVNyTY6TRZlZra75NGtmNUBw&s=10"
+  }
+]
